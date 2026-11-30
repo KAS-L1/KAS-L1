@@ -42,6 +42,10 @@ I've been building software professionally since 2025. Right now I build and mai
 >
 > — **Jay Melendrez**, Tech Leader & Builder of Innovators, Socia
 
+> I would confidently recommend Kas to any team looking for someone with initiative, dedication, and a growth-oriented mindset.
+>
+> — **Dan Lester Avelino**, Creative & Marketing Director, Aveba Group LLC (formerly Associate Creative Director, SOCIA)
+
 > What matters most is the character and professionalism an individual brings to the team, and Kas embodies these qualities.
 >
 > — **Danneil Louven Alinea**, Developer / AI Engineer
